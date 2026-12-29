@@ -1,0 +1,257 @@
+{
+  "device": "cuda",
+  "epochs": 60,
+  "chips": 446,
+  "countries": {
+    "Bolivia": {
+      "chips": 15,
+      "otsu": {
+        "iou": 0.381,
+        "iou_flood_only": 0.365,
+        "precision": 0.405,
+        "recall": 0.865
+      },
+      "fixed cut": {
+        "iou": 0.543,
+        "iou_flood_only": 0.536,
+        "precision": 0.868,
+        "recall": 0.592
+      },
+      "unet": {
+        "iou": 0.419,
+        "iou_flood_only": 0.392,
+        "precision": 0.892,
+        "recall": 0.441
+      }
+    },
+    "Ghana": {
+      "chips": 53,
+      "otsu": {
+        "iou": 0.09,
+        "iou_flood_only": 0.076,
+        "precision": 0.096,
+        "recall": 0.595
+      },
+      "fixed cut": {
+        "iou": 0.379,
+        "iou_flood_only": 0.312,
+        "precision": 0.769,
+        "recall": 0.427
+      },
+      "unet": {
+        "iou": 0.444,
+        "iou_flood_only": 0.383,
+        "precision": 0.768,
+        "recall": 0.513
+      }
+    },
+    "India": {
+      "chips": 68,
+      "otsu": {
+        "iou": 0.242,
+        "iou_flood_only": 0.198,
+        "precision": 0.255,
+        "recall": 0.826
+      },
+      "fixed cut": {
+        "iou": 0.453,
+        "iou_flood_only": 0.369,
+        "precision": 0.788,
+        "recall": 0.517
+      },
+      "unet": {
+        "iou": 0.529,
+        "iou_flood_only": 0.436,
+        "precision": 0.81,
+        "recall": 0.604
+      }
+    },
+    "Mekong": {
+      "chips": 30,
+      "otsu": {
+        "iou": 0.496,
+        "iou_flood_only": 0.393,
+        "precision": 0.568,
+        "recall": 0.796
+      },
+      "fixed cut": {
+        "iou": 0.756,
+        "iou_flood_only": 0.669,
+        "precision": 0.962,
+        "recall": 0.779
+      },
+      "unet": {
+        "iou": 0.872,
+        "iou_flood_only": 0.826,
+        "precision": 0.938,
+        "recall": 0.925
+      }
+    },
+    "Nigeria": {
+      "chips": 18,
+      "otsu": {
+        "iou": 0.306,
+        "iou_flood_only": 0.275,
+        "precision": 0.39,
+        "recall": 0.588
+      },
+      "fixed cut": {
+        "iou": 0.554,
+        "iou_flood_only": 0.516,
+        "precision": 0.943,
+        "recall": 0.574
+      },
+      "unet": {
+        "iou": 0.735,
+        "iou_flood_only": 0.712,
+        "precision": 0.957,
+        "recall": 0.76
+      }
+    },
+    "Pakistan": {
+      "chips": 28,
+      "otsu": {
+        "iou": 0.134,
+        "iou_flood_only": 0.103,
+        "precision": 0.145,
+        "recall": 0.647
+      },
+      "fixed cut": {
+        "iou": 0.195,
+        "iou_flood_only": 0.143,
+        "precision": 0.242,
+        "recall": 0.503
+      },
+      "unet": {
+        "iou": 0.292,
+        "iou_flood_only": 0.221,
+        "precision": 0.399,
+        "recall": 0.522
+      }
+    },
+    "Paraguay": {
+      "chips": 67,
+      "otsu": {
+        "iou": 0.197,
+        "iou_flood_only": 0.126,
+        "precision": 0.205,
+        "recall": 0.829
+      },
+      "fixed cut": {
+        "iou": 0.49,
+        "iou_flood_only": 0.32,
+        "precision": 0.659,
+        "recall": 0.656
+      },
+      "unet": {
+        "iou": 0.563,
+        "iou_flood_only": 0.383,
+        "precision": 0.792,
+        "recall": 0.661
+      }
+    },
+    "Somalia": {
+      "chips": 26,
+      "otsu": {
+        "iou": 0.104,
+        "iou_flood_only": 0.104,
+        "precision": 0.11,
+        "recall": 0.63
+      },
+      "fixed cut": {
+        "iou": 0.14,
+        "iou_flood_only": 0.14,
+        "precision": 0.18,
+        "recall": 0.384
+      },
+      "unet": {
+        "iou": 0.288,
+        "iou_flood_only": 0.288,
+        "precision": 0.444,
+        "recall": 0.45
+      }
+    },
+    "Spain": {
+      "chips": 30,
+      "otsu": {
+        "iou": 0.276,
+        "iou_flood_only": 0.173,
+        "precision": 0.296,
+        "recall": 0.804
+      },
+      "fixed cut": {
+        "iou": 0.597,
+        "iou_flood_only": 0.438,
+        "precision": 0.701,
+        "recall": 0.8
+      },
+      "unet": {
+        "iou": 0.726,
+        "iou_flood_only": 0.583,
+        "precision": 0.874,
+        "recall": 0.811
+      }
+    },
+    "Sri-Lanka": {
+      "chips": 42,
+      "otsu": {
+        "iou": 0.188,
+        "iou_flood_only": 0.082,
+        "precision": 0.213,
+        "recall": 0.608
+      },
+      "fixed cut": {
+        "iou": 0.568,
+        "iou_flood_only": 0.149,
+        "precision": 0.813,
+        "recall": 0.653
+      },
+      "unet": {
+        "iou": 0.378,
+        "iou_flood_only": 0.099,
+        "precision": 0.968,
+        "recall": 0.383
+      }
+    },
+    "USA": {
+      "chips": 69,
+      "otsu": {
+        "iou": 0.107,
+        "iou_flood_only": 0.068,
+        "precision": 0.109,
+        "recall": 0.814
+      },
+      "fixed cut": {
+        "iou": 0.391,
+        "iou_flood_only": 0.266,
+        "precision": 0.46,
+        "recall": 0.722
+      },
+      "unet": {
+        "iou": 0.503,
+        "iou_flood_only": 0.348,
+        "precision": 0.764,
+        "recall": 0.595
+      }
+    }
+  },
+  "all_countries": {
+    "otsu": {
+      "iou": 0.208,
+      "iou_flood_only": 0.152
+    },
+    "fixed cut": {
+      "iou": 0.481,
+      "iou_flood_only": 0.359
+    },
+    "unet": {
+      "iou": 0.569,
+      "iou_flood_only": 0.476
+    }
+  },
+  "mean_over_countries": {
+    "otsu": 0.229,
+    "fixed cut": 0.461,
+    "unet": 0.523
+  }
+}
