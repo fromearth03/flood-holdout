@@ -1,5 +1,7 @@
 # flood-holdout
 
+![Radar image, water found by the network and water drawn by hand, Pakistan](pictures/cover.webp)
+
 Can a flood map model be trusted in a country it has never seen?
 
 Flood models are often tested on images from the same floods they were trained on. A relief team needs the opposite: a map for the next flood, in a new place. This project trains on ten countries, tests on the eleventh, and repeats that for all eleven. The figure shows Pakistan, one of the two hardest.
